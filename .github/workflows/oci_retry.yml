@@ -2,6 +2,8 @@ name: OCI ARM Retry
 
 on:
   workflow_dispatch:  # Manual trigger only
+  schedule:
+    - cron: '17 */6 * * *'
 
 concurrency:
   group: oci-retry            # Only one Job allowed per group
